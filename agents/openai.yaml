@@ -1,0 +1,7 @@
+interface:
+  display_name: "网页 UI 去 AI 味"
+  short_description: "制作或改版网页时，按真实内容设计布局、排版与交互，减少模板感"
+  default_prompt: "使用 $design-web-ui 为我的项目制作网页，并检查桌面和手机端的实际效果。"
+
+policy:
+  allow_implicit_invocation: true
